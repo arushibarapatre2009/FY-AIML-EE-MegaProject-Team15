@@ -1,0 +1,49 @@
+{
+  "home": {
+    "base": 91,
+    "shoulder": 47,
+    "elbow": 47
+  },
+  "bin": {
+    "base": 10,
+    "shoulder": 47,
+    "elbow": 31
+  },
+  "claw_open": 106,
+  "claw_closed": 10,
+  "step": 5,
+  "speed": 60,
+  "port": "COM8",
+  "poses": {
+    "1": {
+      "base": 138,
+      "shoulder": 73,
+      "elbow": 68,
+      "claw": 106
+    },
+    "2": {
+      "base": 138,
+      "shoulder": 73,
+      "elbow": 68,
+      "claw": 15
+    },
+    "3": {
+      "base": 24,
+      "shoulder": 43,
+      "elbow": 71,
+      "claw": 15
+    },
+    "4": {
+      "base": 24,
+      "shoulder": 43,
+      "elbow": 71,
+      "claw": 106
+    }
+  },
+  "calibrated": {
+    "home": true,
+    "bin": true,
+    "open": true,
+    "closed": true
+  }
+}
